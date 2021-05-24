@@ -48,8 +48,7 @@ This demo is based on Lecture 16.2 from [ROS course by Juan Rojas](https://youtu
 If either coke is not on the table, delete the corresponding model and spawn it with its command (coke_can for coke in the room, coke_can2 for coke outside the room):
 
     $ roslaunch exmpl_models add_coke_can.launch
-    $ roslaunch exmpl_models add_coke_can2
-.launch 
+    $ roslaunch exmpl_models add_coke_can2.launch 
 
 Start all the responding nodes:
 
@@ -60,4 +59,30 @@ Start the task motion:
     $ rosrun coordinator project_fetch_and_stack_client 
 
 ## Project Video
-some link here
+[![ProjectDemoVideo](https://img.youtube.com/vi/MNI8lGH6pHA/0.jpg)](https://youtu.be/MNI8lGH6pHA)
+
+## List of Modified Files
+While this project is forked from [rojas70](https://github.com/rojas70/learning_ros_noetic), most of the files are identical to the original ones. Here are a list of files that are modified/added. Please kindly download them to run the project demo instead of cloning the entire project.
+
+Added files:
+* exmpl_models/launch/add_coke_can.launch
+* exmpl_models/launch/add_coke_can2.launch
+* exmpl_models/launch/add_table_and_coke.launch
+* Part_2/example_gazebo_set_state/src/reset_coke_state.cpp
+* Part_5/object_grabber/src/project_object_grabber_action_client.cpp
+* Part_6/coordinator/src/project_fetch_and_stack_client.cpp
+
+Modified files:
+* Part_2/example_gazebo_set_state/CMakeLists.txt
+* Part_3/object_finder/src/example_object_finder_action_client.cpp
+* Part_3/object_finder/src/object_finder_as.cpp
+* Part_3/simple_camera_model/launch/kinect_simu2.launch
+* Part_3/object_manipulation_properties/src/rethink_gripper_rt_manip_fncs.cpp
+* Part_4/mobot_nav_config/global_costmap_params.yaml
+* Part_4/mobot_nav_config/local_costmap_params.yaml
+* Part_5/object_grabber/CMakeLists.txt
+* Part_5/object_grabber/src/object_grabber.cpp
+* learning_ros_external_pkgs_noetic/baxter_common/baxter_description/urdf/right_end_effector.urdf.xacro (Edited file can be found in Part_5/object_grabber/urdf/right_end_effector.urdf.xacro)
+* Part_6/baxter_variations/baxter_on_mobot.launch
+* Part_6/baxter_variations/baxter_on_pedestal_w_kinect.launch
+* Part_6/coordinator/CMakeLists.txt

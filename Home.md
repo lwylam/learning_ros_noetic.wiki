@@ -1,1 +1,1 @@
-Welcome to the learning_ros_noetic wiki!
+Please refer to [Run Demo Simulations](https://github.com/lwylam/learning_ros_noetic/wiki/Run-Demo-Simulations) to try out the project code. Please also remember to do catkin_make to build the files before running the code. Thank you!

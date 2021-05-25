@@ -59,7 +59,7 @@ Start the task motion:
     $ rosrun coordinator project_fetch_and_stack_client 
 
 ## Project Video
-[![ProjectDemoVideo](https://img.youtube.com/vi/MNI8lGH6pHA/0.jpg)](https://youtu.be/MNI8lGH6pHA)
+[![ProjectDemoVideo](https://img.youtube.com/vi/uxVt_JNP_rI/0.jpg)](https://youtu.be/uxVt_JNP_rI)
 
 ## List of Modified Files
 While this project is forked from [rojas70](https://github.com/rojas70/learning_ros_noetic), most of the files are identical to the original ones. Here are a list of files that are modified/added. Please kindly download them to run the project demo instead of cloning the entire project.
